@@ -1,4 +1,6 @@
 # odin-recipes
-This project will be filled by recipes that odin has asked me to do.
-im a little forget about my past lesson but i'll try my best to remember.
-im so excited to learn more, i need to motivate myself
+This project is a task given by odin project. Including lesson:
+- Ordered List and Unordered List
+- Relatives Links
+- Image tag and its attributes
+- bold tag, italic tag, and header tag
