@@ -1,0 +1,37 @@
+h1 {
+    background-color: #760031;
+    height: 100px;
+    margin: -10px -10px 12px;
+    box-sizing: border-box;
+    padding: 30px;    
+    color: white;
+}
+
+ul {
+    display: flex;
+    border: 5px dashed #760031;
+}
+
+li {
+    list-style-type: none;
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(96, 36, 30);
+}
+
+
+.list li{
+    background-color: #FFE2E2;
+    box-sizing: border-box;
+    height: 50px;
+    width: 150px;
+    margin: 12px;
+    border: 2px solid rgb(96, 36, 30);
+    text-align: center;
+}
+
+li, a {
+    align-content: center;
+}
