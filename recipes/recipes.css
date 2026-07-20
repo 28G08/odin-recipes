@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    text-align: center;
+}
+
+.header {
+    background-color: #760031;
+    height: 150px;
+    margin: -10px;
+    padding: 10px;
+}
+
+.header h1 {
+    color: white;
+}
+
+#home-btn {
+    background-color: #FFE2E2;
+    height: 50px;
+    width: 100px;
+    border: 2px solid rgb(96, 36, 30);
+    align-content: center;
+}
+
+#home-btn a {
+    color: rgb(96, 36, 30);
+    text-decoration: none;
+}
+
+.recipe-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 8px dashed #760031;
+    margin-top: 20px;
+    padding: 12px;
+}
+
+.frame {
+    width: 800px;
+    height: 500px;
+    overflow: hidden;
+}
+
+.frame img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.list li {
+    text-align: left;
+}
+
+.cook-ing,
+.cook-step {
+    box-sizing: content-box;
+    margin: 15px auto 0;
+    height: fit-content;
+    width: fit-content;
+}
+
+.cook-ing {
+    background-color: #FFE2E2;
+    border: 5px dotted black;
+    padding: 1%;
+}
+
+/* adjustment katsudon */
+.cook-ing #katsudon-ing {
+    display: flex;
+}
+
+#chic-kat-ing,
+#kat-ing {
+    padding: 12px;
+}
+
+#chic-kat-ing h3,
+#kat-ing h3 {
+    text-align: left;
+}
+/* adjustment katsudon close */
+
+.cook-step {
+    overflow-wrap: break-word;
+    max-width: 98%;
+}
+
+.list.step {
+    display: flex;
+}
+
+.list.step li {
+    border-right: 2px solid black;
+    width: 300px;
+    margin: 10px;
+    padding: 15px;
+    text-align: justify;
+}
+
+.list.step li:last-child {
+    border: none;
+}
